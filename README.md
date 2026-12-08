@@ -24,3 +24,6 @@ Before publishing, confirm the official English name, research area labels, publ
 - Contributor names are not complete bibliographic author lists. DOI links, publication status at record level, and the current NCN project stage are not verified; no invented links or status claims are included.
 - Community directory is based on the Teams roster and confirmed board/supervisor. Check permission for public listing and formal membership before publishing. Private contact details are excluded.
 - Only documented news and project details are included; individual research grants are distinguished from funding awarded to the club itself.
+
+## Language and identity
+The official logo is stored in `assets/logo.webp`. The PL/EN button switches all interface and editorial content; publication titles and venue names retain their original wording. Use `?lang=pl` or `?lang=en` to link directly to a language. The browser remembers the last choice. Update both `data/content.js` and `data/i18n.js` when adding translated research, projects or news (translation arrays use the corresponding record order).
