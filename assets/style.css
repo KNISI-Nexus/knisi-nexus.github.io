@@ -9,8 +9,13 @@
 @media(max-width:360px){.wrap{width:calc(100% - 24px)}.brand small{letter-spacing:.03em}.nav-controls{gap:5px}.menu{padding:8px}.actions .button{width:100%}.hero h1,html[lang=pl] .hero h1{font-size:35px}}
 
 /* Light monochrome brand and responsive agent illustration. */
-.brand img{background:#fff;filter:invert(1);border-radius:0;box-shadow:none;padding:0;object-fit:contain}
+.brand img{background:#fff;filter:none;border-radius:0;box-shadow:none;padding:0;object-fit:contain}
 .hero{background:#fff}
 .hero-art{background:#fff;border:0;box-shadow:none;padding:0;aspect-ratio:auto;max-width:none;min-height:0;border-radius:0;overflow:visible}
 .hero-art img{display:block;width:100%;height:auto;object-fit:contain;max-width:100%;border:0;border-radius:0;box-shadow:none;padding:0}
 @media(max-width:720px){.hero-art{max-width:480px;width:100%;margin-inline:auto}.hero-grid{gap:16px}}
+
+/* Compact hero typography. */
+.hero h1,html[lang=pl] .hero h1{font-size:clamp(38px,4.35vw,62px);letter-spacing:-.05em;line-height:1.12;text-wrap:balance}
+@media(max-width:720px){.hero h1,html[lang=pl] .hero h1{font-size:clamp(32px,8.5vw,48px)}}
+@media(max-width:360px){.hero h1,html[lang=pl] .hero h1{font-size:32px}}

@@ -41,8 +41,8 @@ window.NEXUS_PL = {
       "pl": "<span class=\"dot\"></span> POLITECHNIKA WARSZAWSKA"
     },
     "s10": {
-      "en": "Research in <em>artificial intelligence</em> and multi-agent systems",
-      "pl": "Badania nad <em>sztuczną inteligencją</em> i systemami wieloagentowymi"
+      "en": "<em>Artificial intelligence</em> and multi-agent systems",
+      "pl": "<em>Sztuczna inteligencja</em> i systemy wieloagentowe"
     },
     "s11": {
       "en": "KNISI Nexus is a student research group established in June 2025 at Warsaw University of Technology. Its members conduct research on intelligent information systems, multi-agent architectures and computational decision-making.",
