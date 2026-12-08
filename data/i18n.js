@@ -38,15 +38,15 @@ window.NEXUS_PL = {
     },
     "s9": {
       "en": "<span class=\"dot\"></span> WARSAW UNIVERSITY OF TECHNOLOGY",
-      "pl": "POLITECHNIKA WARSZAWSKA"
+      "pl": "<span class=\"dot\"></span> POLITECHNIKA WARSZAWSKA"
     },
     "s10": {
-      "en": "Research at the<br/>intersection of <em>AI</em><br/>and reasoning.",
-      "pl": "Badania na styku <em>AI</em> i rozumowania."
+      "en": "Research in <em>artificial intelligence</em> and multi-agent systems",
+      "pl": "Badania nad <em>sztuczną inteligencją</em> i systemami wieloagentowymi"
     },
     "s11": {
-      "en": "We are KNISI Nexus, a student research group founded in June 2025 at Warsaw University of Technology. We bring together students and doctoral researchers to explore intelligent information systems, multi-agent architectures and computational decision-making.",
-      "pl": "Jesteśmy KNISI Nexus – Kołem Naukowym Inteligentnych Systemów Informacyjnych, założonym w czerwcu 2025 r. na Politechnice Warszawskiej. Łączymy studentów i doktorantów zainteresowanych inteligentnymi systemami informacyjnymi, architekturami wieloagentowymi i komputerowym wspomaganiem decyzji."
+      "en": "KNISI Nexus is a student research group established in June 2025 at Warsaw University of Technology. Its members conduct research on intelligent information systems, multi-agent architectures and computational decision-making.",
+      "pl": "Koło Naukowe Inteligentnych Systemów Informacyjnych Nexus działa na Politechnice Warszawskiej od czerwca 2025 r. Studenci i doktoranci prowadzą w nim badania nad sztuczną inteligencją, systemami wieloagentowymi i metodami wspomagania decyzji."
     },
     "s12": {
       "en": "Explore our research <span>↗</span>",
@@ -73,15 +73,15 @@ window.NEXUS_PL = {
       "pl": "01 / BADANIA"
     },
     "s18": {
-      "en": "What we explore.",
-      "pl": "Czym się zajmujemy."
+      "en": "Research areas",
+      "pl": "Obszary badawcze"
     },
     "s19": {
-      "en": "Our interests span the foundations and applications of artificial intelligence.",
-      "pl": "Nasze zainteresowania obejmują podstawy i zastosowania sztucznej inteligencji."
+      "en": "Methods and applications of artificial intelligence",
+      "pl": "Metody i zastosowania sztucznej inteligencji"
     },
     "s20": {
-      "en": "Member-led research projects",
+      "en": "Research projects by our members",
       "pl": "Projekty badawcze członków koła"
     },
     "s21": {
@@ -89,16 +89,16 @@ window.NEXUS_PL = {
       "pl": "02 / PUBLIKACJE"
     },
     "s22": {
-      "en": "Research outputs.",
-      "pl": "Dorobek naukowy."
+      "en": "Publications",
+      "pl": "Dorobek naukowy"
     },
     "s23": {
-      "en": "Selected research contributions by members and alumni, including accepted and published work.",
-      "pl": "Wybrane prace członków i absolwentów koła, w tym publikacje opublikowane i zaakceptowane do druku."
+      "en": "Selected work by current and former members",
+      "pl": "Wybrane prace obecnych i byłych członków koła"
     },
     "s24": {
-      "en": "Names shown are Nexus-associated contributors identified in our annual reports, not necessarily complete author lists.",
-      "pl": "Wymienione osoby to autorzy związani z Nexus wskazani w sprawozdaniach rocznych; nie zawsze jest to pełna lista autorów."
+      "en": "Listed authors are affiliated with Nexus; other co-authors may not be shown",
+      "pl": "W wykazie wskazano autorów związanych z kołem, niekoniecznie wszystkich współautorów"
     },
     "s25": {
       "en": "Show more publications",
@@ -109,40 +109,40 @@ window.NEXUS_PL = {
       "pl": "03 / ZESPÓŁ"
     },
     "s27": {
-      "en": "Meet the team.",
-      "pl": "Poznaj nasz zespół."
+      "en": "Our team",
+      "pl": "Zespół koła"
     },
     "s28": {
-      "en": "Students, doctoral researchers, alumni and academic mentors.",
-      "pl": "Studenci, doktoranci, absolwenci i opiekun naukowy."
+      "en": "Students, doctoral researchers, former members and academic supervisor",
+      "pl": "Studenci, doktoranci, byli członkowie i opiekun naukowy"
     },
     "s29": {
-      "en": "Our community directory includes people associated with Nexus, including alumni; it is not a formal membership register.",
-      "pl": "Katalog społeczności Nexus obejmuje także absolwentów i nie stanowi formalnego rejestru członków."
+      "en": "Current and former members of the Nexus community",
+      "pl": "Osoby związane z działalnością koła"
     },
     "s30": {
       "en": "04 / NEWS &amp; SEMINARS",
       "pl": "04 / AKTUALNOŚCI I SEMINARIA"
     },
     "s31": {
-      "en": "What's happening.",
-      "pl": "Co u nas słychać."
+      "en": "News and events",
+      "pl": "Aktualności i wydarzenia"
     },
     "s32": {
-      "en": "Research seminars, conference participation and group updates.",
-      "pl": "Seminaria naukowe, udział w konferencjach i aktualności koła."
+      "en": "Research seminars, conferences and other activities",
+      "pl": "Seminaria naukowe, konferencje i pozostałe wydarzenia"
     },
     "s33": {
       "en": "05 / JOIN US",
       "pl": "05 / DOŁĄCZ DO NAS"
     },
     "s34": {
-      "en": "Curious about AI?<br/>Let's talk.",
-      "pl": "Interesujesz się AI?<br>Porozmawiajmy."
+      "en": "Join Nexus",
+      "pl": "Dołącz do Nexus"
     },
     "s35": {
-      "en": "Interested in research, scientific collaboration or joining Nexus? Get in touch to learn more about our group.",
-      "pl": "Interesują Cię badania, współpraca naukowa lub członkostwo w Nexus? Skontaktuj się z nami."
+      "en": "Contact us if you would like to join the group or discuss research collaboration.",
+      "pl": "Osoby zainteresowane członkostwem w kole lub współpracą naukową zachęcamy do kontaktu."
     },
     "s36": {
       "en": "Contact us <span>↗</span>",
@@ -188,57 +188,57 @@ window.NEXUS_PL = {
   "research": [
     {
       "title": "Systemy wieloagentowe",
-      "description": "Koordynacja, współpraca i architektury współdziałających inteligentnych agentów."
+      "description": "Koordynacja, komunikacja i współpraca agentów"
     },
     {
-      "title": "LLM i architektury kognitywne",
-      "description": "Modele językowe, ustrukturyzowane rozumowanie i podejścia kognitywne w AI."
+      "title": "Modele językowe i architektury kognitywne",
+      "description": "Duże modele językowe, metody wnioskowania i modelowanie procesów poznawczych"
     },
     {
-      "title": "Argumentacja komputerowa",
-      "description": "Argumentacja formalna, debata, perswazja i rozumowanie w warunkach niepewności."
+      "title": "Argumentacja obliczeniowa",
+      "description": "Modele argumentacji, debaty, perswazji i wnioskowania w warunkach niepewności"
     },
     {
-      "title": "Wiarygodna i wyjaśnialna AI",
-      "description": "Weryfikacja, przejrzystość i niezawodność inteligentnych systemów."
+      "title": "Wiarygodność i wyjaśnialność AI",
+      "description": "Weryfikacja wyników, interpretowalność modeli i niezawodność systemów"
     },
     {
-      "title": "AI w finansach i podejmowaniu decyzji",
-      "description": "Prognozowanie, sekwencyjne podejmowanie decyzji i inteligentne systemy finansowe."
+      "title": "Sztuczna inteligencja w finansach",
+      "description": "Prognozowanie, analiza rynków i wspomaganie decyzji finansowych"
     },
     {
-      "title": "Eksploracja danych i analityka blockchain",
-      "description": "Uczenie się na złożonych zbiorach danych, wzorce zachowań i systemy zdecentralizowane."
+      "title": "Eksploracja danych i analiza blockchain",
+      "description": "Analiza wzorców zachowań i danych z systemów zdecentralizowanych"
     }
   ],
   "projects": [
     {
       "title": "Architektury kognitywne i rozwiązania wieloagentowe w inteligentnych systemach informacyjnych",
-      "description": "Indywidualny projekt badawczy Feliksa Bańki, finansowany w ramach programu MNiSW wspierającego rozwój kompetencji i umiejętności studentów. Projekt dotyczył integracji LLM z architekturami wieloagentowymi oraz inteligentnymi systemami analitycznymi i decyzyjnymi.",
+      "description": "Indywidualny projekt badawczy Feliksa Bańki, finansowany przez MNiSW w ramach programu wspierającego rozwój kompetencji studentów. Badania dotyczyły wykorzystania dużych modeli językowych i systemów wieloagentowych w analizie danych oraz podejmowaniu decyzji.",
       "meta": "MNiSW · Feliks Bańka · Zakończony we wrześniu 2026 r.",
       "outcome": "Wyniki badań zaprezentowano na EXTRAAMAS (AAMAS 2026) i ICCS 2026."
     },
     {
       "title": "Komunikacja perswazyjna człowieka i dużych modeli językowych",
-      "description": "Trzyletni indywidualny projekt NCN PRELUDIUM Eweliny Gajewskiej dotyczący taktyk, skuteczności i wykrywalności perswazji ludzkiej i sztucznej, w tym zbiorów danych, narzędzi analitycznych i procedur eksperymentalnych.",
-      "meta": "NCN PRELUDIUM · Ewelina Gajewska · Grant wykazany w 2025 r."
+      "description": "Trzyletni projekt badawczy Eweliny Gajewskiej finansowany przez NCN w ramach konkursu PRELUDIUM. Jego przedmiotem są taktyki, skuteczność i wykrywalność perswazji w komunikacji człowieka i dużych modeli językowych.",
+      "meta": "NCN PRELUDIUM · Ewelina Gajewska"
     }
   ],
   "news": [
     {
-      "title": "Podsumowanie badań i seminariów w 2026 r.",
+      "title": "Działalność naukowa w 2026 r.",
       "type": "Podsumowanie roku",
-      "description": "W 2026 r. Nexus zorganizował pięć seminariów naukowych. Sprawozdanie roczne obejmuje 29 odrębnych prac członków i niedawnych absolwentów, w tym publikacje opublikowane i zaakceptowane na konferencjach międzynarodowych oraz w innych miejscach publikacji."
+      "description": "W 2026 r. koło zorganizowało pięć seminariów naukowych. Dorobek członków i byłych członków ujęty w tegorocznym sprawozdaniu obejmuje 29 prac opublikowanych lub przyjętych do publikacji."
     },
     {
-      "title": "Zakończenie ministerialnego projektu badawczego",
+      "title": "Zakończenie projektu finansowanego przez MNiSW",
       "type": "Badania",
       "description": "Feliks Bańka zakończył indywidualny projekt finansowany przez MNiSW dotyczący architektur kognitywnych i systemów wieloagentowych. Wyniki zaprezentowano na EXTRAAMAS, warsztacie AAMAS 2026, oraz ICCS 2026."
     },
     {
-      "title": "Pierwsze półrocze działalności Nexus",
+      "title": "Pierwsze półrocze działalności koła",
       "type": "Podsumowanie roku",
-      "description": "W pierwszym półroczu działalności Nexus zorganizował trzy seminaria naukowe. Według sprawozdania za 2025 r. dziesięciu członków prezentowało badania na jedenastu konferencjach międzynarodowych."
+      "description": "W pierwszym półroczu działalności koło zorganizowało trzy seminaria naukowe. Dziesięciu członków prezentowało wyniki badań na jedenastu konferencjach międzynarodowych."
     },
     {
       "title": "5. Europejska Konferencja Argumentacji",
@@ -246,32 +246,32 @@ window.NEXUS_PL = {
       "description": "Ewelina Gajewska była członkinią komitetu organizacyjnego ECA 2025 na Politechnice Warszawskiej. W wydarzeniu uczestniczyło ponad 200 badaczy z instytucji międzynarodowych."
     },
     {
-      "title": "Nexus rozpoczyna działalność naukową",
+      "title": "Powstanie KNISI Nexus",
       "type": "Aktualności koła",
-      "description": "KNISI Nexus rozpoczęło działalność w czerwcu 2025 r., tworząc przestrzeń dla studentów i doktorantów do rozwijania kompetencji badawczych, wymiany pomysłów i współpracy nad inteligentnymi systemami informacyjnymi."
+      "description": "Koło rozpoczęło działalność w czerwcu 2025 r. na Politechnice Warszawskiej."
     }
   ],
   "terms": {
     "Scientific Supervisor": "Opiekun naukowy",
     "Executive Board": "Zarząd",
-    "Research community": "Społeczność badawcza",
-    "Alumni": "Absolwenci",
+    "Research community": "Społeczność koła",
+    "Alumni": "Byli członkowie",
     "Members": "Członkowie",
     "Scientific supervisor · PhD, Eng.": "Opiekun naukowy · dr inż.",
     "Chair": "Przewodniczący",
     "Vice-chair": "Wiceprzewodniczący",
     "Treasurer · Doctoral researcher": "Skarbniczka · doktorantka",
-    "Student": "Osoba studiująca",
+    "Student": "Student",
     "Doctoral researcher": "Doktorant",
-    "Former member": "Absolwent koła",
+    "Former member": "Były członek koła",
     "Conference paper": "Artykuł konferencyjny",
     "Journal article": "Artykuł naukowy",
     "Workshop paper": "Artykuł warsztatowy",
     "Book chapter": "Rozdział w książce",
     "Proceedings paper": "Artykuł w materiałach konferencyjnych",
     "All years": "Wszystkie lata",
-    "No matching publications.": "Brak pasujących publikacji.",
-    "Try a different search or year.": "Zmień zapytanie lub rok.",
+    "No matching publications.": "Brak wyników",
+    "Try a different search or year.": "Zmień zapytanie lub rok",
     "Publication list coming soon.": "Lista publikacji w przygotowaniu.",
     "Our research bibliography will be added here.": "Tutaj pojawi się bibliografia.",
     "Team directory coming soon.": "Lista zespołu w przygotowaniu.",

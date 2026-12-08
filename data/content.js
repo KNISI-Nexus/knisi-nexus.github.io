@@ -2,28 +2,28 @@
 window.NEXUS = {
   "research": [
     {
-      "title": "Multi-Agent Systems",
-      "description": "Coordination, cooperation and architectures for interacting intelligent agents."
+      "title": "Multi-agent systems",
+      "description": "Agent coordination, communication and cooperation"
     },
     {
-      "title": "LLMs & Cognitive Architectures",
-      "description": "Language models, structured reasoning and cognitive approaches to AI."
+      "title": "Language models and cognitive architectures",
+      "description": "Large language models, reasoning methods and cognitive modelling"
     },
     {
-      "title": "Computational Argumentation",
-      "description": "Formal argumentation, debate, persuasion and reasoning under uncertainty."
+      "title": "Computational argumentation",
+      "description": "Models of argumentation, debate, persuasion and reasoning under uncertainty"
     },
     {
-      "title": "Trustworthy & Explainable AI",
-      "description": "Verification, transparency and reliability of intelligent systems."
+      "title": "Trustworthy and explainable AI",
+      "description": "Verification, interpretability and system reliability"
     },
     {
-      "title": "Financial AI & Decision-Making",
-      "description": "Forecasting, sequential decision-making and intelligent financial systems."
+      "title": "AI in finance",
+      "description": "Forecasting, market analysis and financial decision-making"
     },
     {
-      "title": "Data Mining & Blockchain Analytics",
-      "description": "Learning from complex datasets, behavioral patterns and decentralized systems."
+      "title": "Data mining and blockchain analytics",
+      "description": "Behavioural patterns and data from decentralised systems"
     }
   ],
   "projects": [
@@ -36,7 +36,7 @@ window.NEXUS = {
     {
       "title": "Persuasive communication of humans and large language models",
       "description": "Three-year individual NCN PRELUDIUM project awarded to Ewelina Gajewska, studying the tactics, effectiveness and detectability of human and artificial persuasion, including datasets, analytical tools and experimental procedures.",
-      "meta": "NCN PRELUDIUM · Ewelina Gajewska · Award reported in 2025"
+      "meta": "NCN PRELUDIUM · Ewelina Gajewska"
     }
   ],
   "publications": [
@@ -627,13 +627,13 @@ window.NEXUS = {
   "news": [
     {
       "date": "2026-12",
-      "title": "2026 research and seminar review",
+      "title": "Research in 2026",
       "type": "Annual review",
-      "description": "Nexus organised five research seminars in 2026. The annual report lists 29 distinct research contributions, including accepted and published work by members and recent alumni, across international conferences and other publication venues."
+      "description": "Nexus held five research seminars in 2026. Its annual report records 29 accepted or published research contributions by current and former members."
     },
     {
       "date": "2026-09",
-      "title": "Completion of a ministerial research project",
+      "title": "Completion of the MNiSW-funded research project",
       "type": "Research",
       "description": "Feliks Bańka completed his individual MNiSW-funded research project on cognitive architectures and multi-agent systems. Research results were presented at EXTRAAMAS, a workshop at AAMAS 2026, and ICCS 2026."
     },
@@ -641,7 +641,7 @@ window.NEXUS = {
       "date": "2025-12",
       "title": "First half-year of Nexus",
       "type": "Annual review",
-      "description": "During its first half-year of activity, Nexus organised three research seminars. Ten members presented research at eleven international conferences, as recorded in the 2025 annual report."
+      "description": "Nexus held three research seminars in its first six months. Ten members presented their work at eleven international conferences."
     },
     {
       "date": "2025-09-23",
@@ -651,9 +651,9 @@ window.NEXUS = {
     },
     {
       "date": "2025-06",
-      "title": "Nexus begins its research activities",
+      "title": "KNISI Nexus established",
       "type": "Group update",
-      "description": "KNISI Nexus began its activities in June 2025, creating a space for students and doctoral researchers to develop research skills, exchange ideas and collaborate on intelligent information systems."
+      "description": "The group began its activities in June 2025 at Warsaw University of Technology."
     }
   ]
 };
