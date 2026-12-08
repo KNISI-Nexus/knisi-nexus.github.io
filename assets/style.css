@@ -7,3 +7,70 @@
 @media(max-width:1060px){.menu{display:block;background:white;border:1px solid var(--line);border-radius:5px;padding:8px 13px;color:var(--ink);font:inherit;font-size:13px}nav{display:none;position:absolute;top:100%;left:0;right:0;background:white;border-bottom:1px solid var(--line);padding:16px 18px;flex-direction:column;align-items:stretch;gap:5px;max-height:calc(100dvh - 77px);overflow-y:auto}nav.open{display:flex}nav a{padding:10px;min-height:44px}.nav{justify-content:space-between}}
 @media(max-width:720px){.hero-art{max-width:350px}.hero-grid{gap:30px}.hero h1,html[lang=pl] .hero h1{font-size:clamp(36px,9vw,54px)}.lead{font-size:16px}.hero{padding:38px 0}.brand{gap:8px;font-size:18px}.brand img{width:40px;height:40px}.brand small{font-size:7px}.nav{gap:8px}.actions .button{min-height:44px}.filters select{min-height:44px}.filters input{min-height:44px}}
 @media(max-width:360px){.wrap{width:calc(100% - 24px)}.brand small{letter-spacing:.03em}.nav-controls{gap:5px}.menu{padding:8px}.actions .button{width:100%}.hero h1,html[lang=pl] .hero h1{font-size:35px}}
+
+
+/* --- Logo treatment refinement: softer identity across the site --- */
+.brand img{
+  background:#fff;
+  border:1px solid var(--line);
+  box-shadow:0 4px 14px rgba(21,38,60,.08);
+  padding:4px;
+}
+footer .brand img{
+  background:#fff;
+  border:1px solid var(--line);
+  box-shadow:0 4px 14px rgba(21,38,60,.08);
+  padding:4px;
+}
+.hero-art{
+  background:
+    radial-gradient(circle at 20% 20%, rgba(36,91,150,.11), transparent 35%),
+    radial-gradient(circle at 80% 75%, rgba(36,91,150,.09), transparent 30%),
+    linear-gradient(135deg, #f6f9fc 0%, #eef4fa 100%);
+  border:1px solid #d7e1ec;
+  padding:28px;
+  display:grid;
+  place-items:center;
+  position:relative;
+  min-height:420px;
+  aspect-ratio:auto;
+}
+.hero-art::before,
+.hero-art::after{
+  content:"";
+  position:absolute;
+  border-radius:50%;
+  background:rgba(36,91,150,.08);
+  filter:blur(0.4px);
+}
+.hero-art::before{
+  width:140px;height:140px;top:34px;right:36px;
+}
+.hero-art::after{
+  width:90px;height:90px;bottom:40px;left:38px;
+}
+.hero-art img{
+  width:min(82%, 350px);
+  height:auto;
+  aspect-ratio:auto;
+  object-fit:contain;
+  position:relative;
+  z-index:1;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:22px;
+  box-shadow:0 26px 60px rgba(21,38,60,.10), 0 10px 24px rgba(21,38,60,.06);
+}
+@media(max-width:720px){
+  .hero-art{
+    min-height:300px;
+    padding:18px;
+    max-width:360px;
+  }
+  .hero-art img{
+    width:min(84%, 270px);
+    border-radius:18px;
+    padding:16px;
+  }
+}
